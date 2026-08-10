@@ -1,0 +1,65 @@
+[
+  {
+    "round": 1,
+    "challenger": "risk",
+    "target_agent": "liability",
+    "target_clause_id": "R1",
+    "challenge": "(Risk Agent) questions whether severity 5 fully accounts for mitigating language elsewhere in the contract.",
+    "response": "(Liability Agent) maintains the core concern but agrees a consensus severity of 5 better reflects shared uncertainty.",
+    "outcome": "upheld"
+  },
+  {
+    "round": 1,
+    "challenger": "risk",
+    "target_agent": "liability",
+    "target_clause_id": "R2",
+    "challenge": "(Risk Agent) questions whether severity 2 fully accounts for mitigating language elsewhere in the contract.",
+    "response": "(Liability Agent) maintains the core concern but agrees a consensus severity of 2 better reflects shared uncertainty.",
+    "outcome": "upheld"
+  },
+  {
+    "round": 1,
+    "challenger": "risk",
+    "target_agent": "liability",
+    "target_clause_id": "R3",
+    "challenge": "(Risk Agent) questions whether severity 3 fully accounts for mitigating language elsewhere in the contract.",
+    "response": "(Liability Agent) maintains the core concern but agrees a consensus severity of 3 better reflects shared uncertainty.",
+    "outcome": "upheld"
+  },
+  {
+    "round": 1,
+    "challenger": "obligations",
+    "target_agent": "compliance",
+    "target_clause_id": "O1",
+    "challenge": "(Obligations Agent) questions whether severity 3 fully accounts for mitigating language elsewhere in the contract.",
+    "response": "(Compliance Agent) maintains the core concern but agrees a consensus severity of 3 better reflects shared uncertainty.",
+    "outcome": "upheld"
+  },
+  {
+    "round": 1,
+    "challenger": "obligations",
+    "target_agent": "compliance",
+    "target_clause_id": "O2",
+    "challenge": "(Obligations Agent) questions whether severity 3 fully accounts for mitigating language elsewhere in the contract.",
+    "response": "(Compliance Agent) maintains the core concern but agrees a consensus severity of 3 better reflects shared uncertainty.",
+    "outcome": "upheld"
+  },
+  {
+    "round": 1,
+    "challenger": "obligations",
+    "target_agent": "risk",
+    "target_clause_id": "O3",
+    "challenge": "(Obligations Agent) questions whether severity 3 fully accounts for mitigating language elsewhere in the contract.",
+    "response": "(Risk Agent) maintains the core concern but agrees a consensus severity of 3 better reflects shared uncertainty.",
+    "outcome": "upheld"
+  },
+  {
+    "round": 1,
+    "challenger": "obligations",
+    "target_agent": "risk",
+    "target_clause_id": "R1",
+    "challenge": "Peer challenge: does this severity hold without a second agent's corroboration?",
+    "response": "(Risk Agent) adjusts severity from 5 to 4 after the challenge.",
+    "outcome": "revised"
+  }
+]
